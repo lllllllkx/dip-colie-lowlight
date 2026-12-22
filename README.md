@@ -39,8 +39,6 @@
 └─ README_提交清单.md            # 原始工程说明（含逐文件运行入口与遗留问题）
 ```
 
-全部内容约 **116 个文件 / 15 MB**。原始提交包为 1185 个文件、530 MB，其中 948 张逐图结果 PNG（约 469 MB）与开发集、合成噪声数据未收录，理由见第 6 节。
-
 ---
 
 ## 2. 快速开始
@@ -204,8 +202,6 @@ python modules/e_robustness/benchmark_efficiency_review.py --output-dir results/
 | `data/dev/`（27 对开发图） | 19 MB | 用于选参，测试链路不需要；如复现选参过程可从 LOL v1 按编号取 |
 | `data/synthetic_noise/`（82 个文件） | 32.5 MB | 已随附生成脚本与配置，`generate_noise_dataset.py` 可完全重建（随机种子记录在 `records/`） |
 | `results/E2_diagnostics/` 诊断图 | 7 MB | 诊断用中间图，数值结论已保留在 `diagnostic_summary.csv` |
-| `PATH_CHANGES.md` | — | 原始提交包中声明但未实际随附该文件，故本仓库不收录；路径改动说明见下方"已知差异" |
-| 课程设计报告、团队操作手册、实验指导书（.docx） | — | 课程作业文档，不在公开仓库范围内 |
 
 **已知差异/遗留问题**（来自原工程说明，按"不改代码功能"原则保留原状）：
 

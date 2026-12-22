@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 环境自动生成
+environment-lock.txt
+ENVIRONMENT_NOTES.txt
+
+# 运行时产生的重跑结果（保留已交付的 results/ 固化结果）
+results/*_new/
+results/B_traditional/*传统增强结果_*/
+data/synthetic_noise_regenerated/
+
+# 系统
+.DS_Store
+Thumbs.db

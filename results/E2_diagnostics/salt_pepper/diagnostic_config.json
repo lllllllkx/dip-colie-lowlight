@@ -1,0 +1,22 @@
+{
+  "data_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\data\\synthetic_noise",
+  "preprocess_script": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\code\\vendor\\c3gt\\preprocess.py",
+  "output_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\results\\E2_diagnostics\\salt_pepper",
+  "method": "C3GT: mode=joint, filter=guided, W=D*Q",
+  "parameters": {
+    "gamma": 2.0,
+    "T": 0.05,
+    "win": 15,
+    "radius": 15,
+    "eps": 0.05
+  },
+  "densities": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "image_count": 30,
+  "mask_reconstruction": "exact E1 RNG sequence replayed from manifest effective_seed",
+  "metrics": "per-pixel mean absolute RGB error against clean_dark reference; per-image summary equally weighted",
+  "note": "This analysis isolates the C3GT preprocessing module; CoLIE is not run here."
+}

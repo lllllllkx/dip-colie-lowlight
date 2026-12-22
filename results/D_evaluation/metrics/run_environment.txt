@@ -1,0 +1,9 @@
+Python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+NumPy: 1.26.4
+OpenCV: 4.10.0
+scikit-image: 0.24.0
+Samples: ['1.png', '111.png', '146.png', '179.png', '22.png', '23.png', '493.png', '547.png', '55.png', '79.png']
+Methods: ['Input_Low', 'A_CoLIE', 'B_Gamma', 'B_HE', 'B_CLAHE', 'B_MSR_Retinex', 'C0_passthrough', 'C1_fixed', 'C2_brightness', 'C3_joint_bilateral', 'C3G_guided_T05', 'C3GT_guided_T005']
+Data range: 255
+SSIM: structural_similarity(channel_axis=-1, data_range=255)
+Aggregation: mean +/- population standard deviation (ddof=0)

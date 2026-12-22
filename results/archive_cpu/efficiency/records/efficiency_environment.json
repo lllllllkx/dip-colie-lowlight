@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-16 20:33:40",
+  "os": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_logical_cores": 16,
+  "cpu_physical_cores": 12,
+  "total_ram_gb": 15.718,
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "torch": "2.3.1+cpu",
+  "cuda_available": false,
+  "opencv": "4.10.0",
+  "cpu_threads": 1,
+  "epochs": 100,
+  "down_size": 256,
+  "colie_parameters": {
+    "window": 1,
+    "L": 0.5,
+    "alpha": 1,
+    "beta": 20,
+    "gamma": 8,
+    "delta": 5
+  },
+  "C1_preprocess": {
+    "mode": "fixed",
+    "T": 0.5,
+    "sigma_s": 10.0,
+    "sigma_r": 0.1,
+    "win": 15,
+    "d_param": -1,
+    "filter_type": "bilateral",
+    "radius": 5,
+    "eps": 0.02
+  },
+  "C3GT_preprocess": {
+    "mode": "joint",
+    "T": 0.05,
+    "sigma_s": 10.0,
+    "sigma_r": 0.1,
+    "win": 15,
+    "d_param": -1,
+    "filter_type": "guided",
+    "radius": 15,
+    "eps": 0.05
+  },
+  "memory_measurement": "sampled total RSS of worker + descendant processes at 0.1 s interval"
+}

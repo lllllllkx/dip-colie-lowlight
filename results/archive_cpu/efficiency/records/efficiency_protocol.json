@@ -1,0 +1,29 @@
+{
+  "high_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\data\\high",
+  "colie_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\code\\vendor\\colie_cpu",
+  "preprocess_script": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\code\\vendor\\c3gt\\preprocess.py",
+  "methods": [
+    "C0_CoLIE",
+    "C1_Fixed",
+    "C3GT_Proposed"
+  ],
+  "source_images": [
+    "1.png",
+    "22.png",
+    "23.png"
+  ],
+  "resolutions": [
+    "300x200",
+    "600x400",
+    "1200x800"
+  ],
+  "gamma": 2.0,
+  "repeats": 2,
+  "epochs": 100,
+  "down_size": 256,
+  "cpu_threads": 1,
+  "seed": 20261205,
+  "jobs_expected": 54,
+  "timing_definition": "pipeline_seconds = preprocess_seconds + colie_seconds; worker_elapsed_seconds also includes worker startup/import overhead",
+  "input_preparation": "normal RGB image -> resize -> gamma darkening; generated once outside timed run and reused for all methods"
+}

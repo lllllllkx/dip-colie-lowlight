@@ -1,0 +1,43 @@
+{
+  "method": "C0_CoLIE",
+  "created_at": "2026-12-16 11:23:41",
+  "E_root": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E",
+  "reference_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\data\\high",
+  "noise_data_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\data\\synthetic_noise",
+  "colie_dir": "D:\\JNU\\Junior\\202609\\Digital Image Processing\\Curriculum Design\\A-E\\E\\code\\vendor\\colie_cpu",
+  "preprocess_script": null,
+  "noise_types": [
+    "gaussian",
+    "salt_pepper"
+  ],
+  "darkening_gamma": 2.0,
+  "gaussian_sigmas": [
+    0.0,
+    5.0,
+    10.0,
+    15.0
+  ],
+  "salt_pepper_densities": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "max_images_per_condition": "all",
+  "seed": 20261205,
+  "cpu_threads": 1,
+  "colie_config": {
+    "down_size": 256,
+    "epochs": 100,
+    "window": 1,
+    "L": 0.5,
+    "alpha": 1,
+    "beta": 20,
+    "gamma": 8,
+    "delta": 5
+  },
+  "preprocess_config": null,
+  "preprocess_wall_time_seconds": 0.29165530018508434,
+  "method_note": "C3GT uses mode=joint, filter_type=guided, T=0.05, radius=15, eps=0.05; archived C implementation uses W=D*Q and has no explicit Sobel E factor.",
+  "colie_wall_time_seconds": 8165.421280699782,
+  "full_method_wall_time_seconds": 8165.712935999967
+}
